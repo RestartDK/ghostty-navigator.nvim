@@ -2,6 +2,8 @@
 
 Neovim-first pane navigation for Ghostty native splits.
 
+![ghostty-navigator.nvim demo](assets/ghostty-navigator.gif)
+
 This plugin mimics the important part of `vim-tmux-navigator`, but for Ghostty panes on macOS:
 
 1. `Ctrl-h/j/k/l` first tries to move between Neovim windows.
